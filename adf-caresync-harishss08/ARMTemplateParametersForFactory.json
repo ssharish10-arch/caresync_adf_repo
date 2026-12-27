@@ -7,6 +7,18 @@
 		},
 		"LS_ADLS_properties_typeProperties_url": {
 			"value": "https://adlscaresync.dfs.core.windows.net/"
+		},
+		"LS_PostgreSql_properties_typeProperties_server": {
+			"value": "ep-young-night-brp8fmyr-pooler.c-6.ap-southeast-1.aws.neon.tech"
+		},
+		"LS_PostgreSql_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"LS_PostgreSql_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		},
+		"LS_AzureKeyVault_properties_typeProperties_baseUrl": {
+			"value": "https://caresync-keyvault08.vault.azure.net/"
 		}
 	}
 }
